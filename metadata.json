@@ -1,0 +1,6 @@
+{
+  "name": "StudyVerse AI",
+  "description": "Your Universe of Learning - Free Learning. Infinite Possibilities. Featuring an interactive Knowledge Universe map, smart step-by-step tutoring, document summarization, quiz generation, automated flashcards, and student study workspaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
